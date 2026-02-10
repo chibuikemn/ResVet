@@ -1,0 +1,23 @@
+{
+  "job_title": "Software Engineer",
+  "required_skills": [
+    "Python",
+    "JavaScript",
+    "SQL",
+    "REST APIs"
+  ],
+  "preferred_skills": [
+    "React",
+    "Docker",
+    "AWS",
+    "Git"
+  ],
+  "years_of_experience_min": 2,
+  "must_have_keywords": [
+    "backend",
+    "full-stack",
+    "web development"
+  ],
+  "min_match_score": 0.5,
+  "max_resumes_to_process": 50
+}
