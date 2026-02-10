@@ -24,5 +24,6 @@ Thumbs.db
 
 # Project
 resumes/
+!resumes/sample_john_doe.txt
 *.xlsx
 .DS_Store

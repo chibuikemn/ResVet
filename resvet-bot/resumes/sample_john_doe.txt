@@ -1,0 +1,47 @@
+John Doe
+john.doe@email.com
+(555) 123-4567
+linkedin.com/in/johndoe
+
+PROFESSIONAL SUMMARY
+Full-stack Software Engineer with 4 years of experience building web applications using Python, JavaScript, and React. Strong background in REST APIs, database design, and cloud infrastructure on AWS.
+
+TECHNICAL SKILLS
+Languages: Python, JavaScript, Java, SQL
+Frontend: React, Vue.js, HTML5, CSS3
+Backend: Node.js, Flask, Django, FastAPI
+Databases: PostgreSQL, MongoDB, MySQL
+Tools & Platforms: Git, Docker, AWS, GitHub, Jira
+Other: REST APIs, Microservices, Linux, CI/CD
+
+PROFESSIONAL EXPERIENCE
+
+Senior Full-Stack Engineer | TechCorp (2022 - Present)
+- Architected and built backend services in Python using FastAPI
+- Developed React.js frontend components for web applications
+- Implemented Docker containers for application deployment
+- Managed AWS infrastructure including EC2, RDS, and S3
+- Led team of 3 developers in agile environment
+
+Software Engineer | StartupXYZ (2020 - 2022)
+- Built REST APIs using Flask and JavaScript
+- Designed PostgreSQL database schemas
+- Implemented continuous integration/deployment pipelines
+- Optimized SQL queries improving performance by 40%
+
+Junior Developer | WebDev Inc (2019 - 2020)
+- Developed full-stack JavaScript applications
+- Created responsive HTML/CSS interfaces
+- Collaborated with 5+ person development team
+
+EDUCATION
+Bachelor of Science in Computer Science
+State University (2019)
+
+CERTIFICATIONS
+- AWS Solutions Architect Associate
+- Docker Certified Associate
+
+PROJECTS
+- Job Matching Platform (Python, React, PostgreSQL): Built automated job matching system
+- Real-time Analytics Dashboard (JavaScript, Vue.js): Developed real-time data visualization tool
