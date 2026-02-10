@@ -1,6 +1,6 @@
 from pathlib import Path
-from pdf_parser import PDFParser
-from docx_parser import DocxParser
+from parsers.pdf_parser import PDFParser
+from .docx_parser import DocxParser
 
 
 class ResumeParser:
